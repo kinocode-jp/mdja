@@ -4,7 +4,7 @@
 
 [![Crates.io](https://img.shields.io/crates/v/mdja.svg)](https://crates.io/crates/mdja)
 [![Documentation](https://docs.rs/mdja/badge.svg)](https://docs.rs/mdja)
-[![License](https://img.shields.io/crates/l/mdja.svg)](https://github.com/0809android/mdja#license)
+[![License](https://img.shields.io/crates/l/mdja.svg)](https://github.com/kinocode-jp/mdja#license)
 
 ## 特徴
 

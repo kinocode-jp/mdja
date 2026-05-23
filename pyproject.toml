@@ -28,8 +28,8 @@ classifiers = [
 keywords = ["markdown", "japanese", "parser", "commonmark", "gfm"]
 
 [project.urls]
-Homepage = "https://github.com/0809android/mdja"
-Repository = "https://github.com/0809android/mdja"
+Homepage = "https://github.com/kinocode-jp/mdja"
+Repository = "https://github.com/kinocode-jp/mdja"
 Documentation = "https://docs.rs/mdja"
 
 [tool.maturin]

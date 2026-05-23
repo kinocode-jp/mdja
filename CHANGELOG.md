@@ -7,13 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.1.3](https://github.com/0809android/mdja/compare/v0.1.2...v0.1.3) - 2026-05-10
+## [0.1.3](https://github.com/kinocode-jp/mdja/compare/v0.1.2...v0.1.3) - 2026-05-10
 
 ### Other
 
 - Exercise release-plz release PR publishing flow.
 
-## [0.1.2](https://github.com/0809android/mdja/compare/v0.1.1...v0.1.2) - 2026-05-09
+## [0.1.2](https://github.com/kinocode-jp/mdja/compare/v0.1.1...v0.1.2) - 2026-05-09
 
 ### Added
 
@@ -23,7 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Preserve malformed frontmatter as content, handle empty frontmatter, and align Markdown TOC indentation with the TOC tree.
 
-## [0.1.1](https://github.com/0809android/mdja/compare/v0.1.0...v0.1.1) - 2026-05-09
+## [0.1.1](https://github.com/kinocode-jp/mdja/compare/v0.1.0...v0.1.1) - 2026-05-09
 
 ### Other
 
