@@ -46,5 +46,6 @@ package-lock.json
 /js/pkg/
 /js/pkg-nodejs/
 /js/pkg-web/
+AGENTS.md
 *.wasm
 *.wasm.map
